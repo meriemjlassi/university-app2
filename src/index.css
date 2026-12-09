@@ -322,23 +322,20 @@ button, input, select {
   }
 }
 
-/* 404 ERROR PAGE */
+
+/* 404 PAGE - BLACK & RED */
 
 .not-found {
   min-height: 85vh;
-  position: relative;
-  overflow: hidden;
+  background: linear-gradient(135deg, #080808, #191919, #300b10);
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
   padding: 40px 20px;
-  background: linear-gradient(
-    135deg,
-    #0b1120,
-    #17243b,
-    #164e63
-  );
+  position: relative;
+  overflow: hidden;
 }
 
 .error-content {
@@ -347,7 +344,7 @@ button, input, select {
 }
 
 .error-label {
-  color: #2dd4bf;
+  color: #e63946;
   font-size: 13px;
   letter-spacing: 4px;
   font-weight: bold;
@@ -355,11 +352,11 @@ button, input, select {
 }
 
 .error-number {
-  font-size: clamp(110px, 20vw, 190px);
+  font-size: 160px;
   font-weight: 900;
   line-height: 1;
-  color: #2dd4bf;
-  text-shadow: 0 0 20px #2dd4bf66;
+  color: #e63946;
+  text-shadow: 0 0 20px #e6394680;
   animation: float 3s ease-in-out infinite;
 }
 
@@ -370,8 +367,8 @@ button, input, select {
 }
 
 .error-message {
-  color: #cbd5e1;
-  font-size: 16px;
+  color: #cccccc;
+  font-size: 17px;
   line-height: 1.8;
   max-width: 450px;
   margin: auto;
@@ -380,19 +377,18 @@ button, input, select {
 .error-btn {
   display: inline-block;
   margin-top: 30px;
-  padding: 14px 28px;
-  background: #0d9488;
+  padding: 14px 30px;
+  background: #e63946;
   color: white;
-  border-radius: 30px;
+  border-radius: 8px;
   font-weight: bold;
   transition: 0.3s;
 }
 
 .error-btn:hover {
-  background: #2dd4bf;
-  color: #0b1120;
+  background: #b8202c;
   transform: translateY(-5px);
-  box-shadow: 0 8px 25px #2dd4bf55;
+  box-shadow: 0 8px 25px #e6394666;
 }
 
 .error-btn span {
@@ -403,8 +399,8 @@ button, input, select {
   position: absolute;
   top: 15%;
   right: 15%;
-  font-size: 60px;
-  color: #2dd4bf;
+  font-size: 65px;
+  color: #e63946;
   animation: rotate 6s linear infinite;
 }
 
@@ -429,19 +425,17 @@ button, input, select {
 }
 
 @media (max-width: 600px) {
+  .error-number {
+    font-size: 100px;
+  }
+
   .not-found h2 {
     font-size: 24px;
   }
 
   .error-message {
-    font-size: 14px;
-  }
-
-  .error-decoration {
-    right: 8%;
-    font-size: 35px;
+    font-size: 15px;
   }
 }
-
 
 
