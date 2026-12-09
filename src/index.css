@@ -322,29 +322,126 @@ button, input, select {
   }
 }
 
+/* 404 ERROR PAGE */
+
 .not-found {
-  min-height: 70vh;
+  min-height: 85vh;
+  position: relative;
+  overflow: hidden;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  gap: 20px;
-  padding: 30px;
+  padding: 40px 20px;
+  background: linear-gradient(
+    135deg,
+    #0b1120,
+    #17243b,
+    #164e63
+  );
 }
 
-.not-found h1 {
-  font-size: 120px;
-  color: #e63946;
+.error-content {
+  position: relative;
+  z-index: 2;
+}
+
+.error-label {
+  color: #2dd4bf;
+  font-size: 13px;
+  letter-spacing: 4px;
   font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.error-number {
+  font-size: clamp(110px, 20vw, 190px);
+  font-weight: 900;
+  line-height: 1;
+  color: #2dd4bf;
+  text-shadow: 0 0 20px #2dd4bf66;
+  animation: float 3s ease-in-out infinite;
 }
 
 .not-found h2 {
-  font-size: 30px;
+  color: white;
+  font-size: 32px;
+  margin: 20px 0;
 }
 
-.not-found p {
-  color: #cccccc;
-  font-size: 17px;
+.error-message {
+  color: #cbd5e1;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 450px;
+  margin: auto;
 }
+
+.error-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 28px;
+  background: #0d9488;
+  color: white;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.error-btn:hover {
+  background: #2dd4bf;
+  color: #0b1120;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px #2dd4bf55;
+}
+
+.error-btn span {
+  margin-right: 8px;
+}
+
+.error-decoration {
+  position: absolute;
+  top: 15%;
+  right: 15%;
+  font-size: 60px;
+  color: #2dd4bf;
+  animation: rotate 6s linear infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 600px) {
+  .not-found h2 {
+    font-size: 24px;
+  }
+
+  .error-message {
+    font-size: 14px;
+  }
+
+  .error-decoration {
+    right: 8%;
+    font-size: 35px;
+  }
+}
+
+
 
